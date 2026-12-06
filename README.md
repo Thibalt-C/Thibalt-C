@@ -1,5 +1,12 @@
-## Hi there 👋
+## Hi there, I'm Thibault Chardon 👋
 
+I just obtained a Master's degree in Geoscience and Remote Sensing from the [Institut de Physique du Globe de Paris (IPGP)](https://www.ipgp.fr/en/) and [Sorbonne Université](https://www.sorbonne-universite.fr/en).
+
+- 🌱 I’m currently learning to drive! 🚗
+- 👯 I’m looking to collaborate with people working on various topics in Earth Sciences, and with a high appreciation of interdisciplinarity
+- 🤔 I’m looking for help for finding a job in research, as for now. If you got interested in my repos and have open positions, don't hesitate to reach me!
+- 📫 How to reach me: email me at chardon@ipgp.fr
+- 😄 Pronouns: He/him
 <!--
 **Thibalt-C/Thibalt-C** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
